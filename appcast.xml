@@ -6,6 +6,14 @@
         <language>en</language>
         <!-- Items are added automatically by generate_appcast during releases -->
         <item>
+            <title>2.11.23</title>
+            <pubDate>Sat, 05 Dec 2026 12:25:42 -0500</pubDate>
+            <sparkle:version>1325</sparkle:version>
+            <sparkle:shortVersionString>2.11.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/abubakrlatif76/FluidVox/releases/download/v2.11.23/fluidvox.dmg" length="42373864" type="application/octet-stream" sparkle:edSignature="wpuy3HKVDdJWEPwa0lSReYL1hLjr6LCmNT1KJ3Ypw0qngt8hULf8kWdUY4yTOOKBK88k0R4erR2N9We9Wi9oCA=="/>
+        </item>
+        <item>
             <title>2.11.22</title>
             <pubDate>Fri, 04 Dec 2026 13:34:41 -0500</pubDate>
             <sparkle:version>1321</sparkle:version>
@@ -20,14 +28,6 @@
             <sparkle:shortVersionString>2.11.21</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/abubakrlatif76/FluidVox/releases/download/v2.11.21/fluidvox.dmg" length="42283237" type="application/octet-stream" sparkle:edSignature="5DTPJu8jXYcWX0V0rYwHHfJTZpeEDQte7YlaHbdFx6HHoXwzWQaZdQ74WHgxYYSUxIljmTabfoH3mGhpXzgsDA=="/>
-        </item>
-        <item>
-            <title>2.11.20</title>
-            <pubDate>Tue, 03 Nov 2026 16:19:37 -0500</pubDate>
-            <sparkle:version>1267</sparkle:version>
-            <sparkle:shortVersionString>2.11.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/abubakrlatif76/FluidVox/releases/download/v2.11.20/fluidvox.dmg" length="42177079" type="application/octet-stream" sparkle:edSignature="BfPoARdKk8N52MRMkWS3ZqJuV9PcRQagGj5OUgGJfyXV2Ewfkc0m6lJhbTBOhqdL2V0Fqel3bhnzocUZp3N1CA=="/>
         </item>
     </channel>
 </rss>
